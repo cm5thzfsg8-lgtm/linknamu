@@ -1,9 +1,10 @@
 import { profile } from "@/data/profile";
 import { getMongoClient } from "@/lib/mongodb";
 
-const validIds = new Set(profile.links.map((l) => l.id));
+/** 기록 가능한 링크 id: "과목id/항목id" (예: "math/add") */
+const validIds = new Set(profile.subjects.flatMap((s) => s.items.map((i) => `${s.id}/${i.id}`)));
 
-/** 링크 클릭 수 +1 — body: {"linkId": "..."} */
+/** 링크 클릭 수 +1 — body: {"linkId": "math/add"} */
 export async function POST(request: Request) {
   let linkId: unknown;
   try {
