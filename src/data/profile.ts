@@ -42,10 +42,7 @@ export const profile: Profile = {
       tone: "orange",
       cheer: "소리 내어 또박또박 읽어 봐요!",
       items: [
-        { id: "letters", label: "한글 익히기", icon: "ㄱ", tone: "blue", url: "https://example.com/korean/letters" },
-        { id: "dictation", label: "받아쓰기", icon: "✎", tone: "orange", url: "https://example.com/korean/dictation" },
-        { id: "reading", label: "책 읽기", icon: "책", tone: "green", url: "https://example.com/korean/reading" },
-        { id: "writing", label: "글쓰기", icon: "글", tone: "purple", url: "https://example.com/korean/writing" },
+        { id: "emotion-cards", label: "감정카드", icon: "😊", tone: "pink", url: "https://cm5thzfsg8-lgtm.github.io/mind/" },
       ],
     },
     {
