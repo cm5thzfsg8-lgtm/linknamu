@@ -55,10 +55,7 @@ export const profile: Profile = {
       tone: "green",
       cheer: "천천히 생각하면 답이 보여요!",
       items: [
-        { id: "add", label: "덧셈", icon: "+", tone: "blue", url: "https://example.com/math/add" },
-        { id: "subtract", label: "뺄셈", icon: "−", tone: "orange", url: "https://example.com/math/subtract" },
-        { id: "multiply", label: "곱셈", icon: "×", tone: "green", url: "https://example.com/math/multiply" },
-        { id: "divide", label: "나눗셈", icon: "÷", tone: "purple", url: "https://example.com/math/divide" },
+        { id: "plus-minus", label: "덧셈과 뺄셈", icon: "±", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/plusminus/" },
       ],
     },
     {
@@ -68,9 +65,7 @@ export const profile: Profile = {
       tone: "red",
       cheer: "주변을 잘 살펴보면 재미있는 게 가득해요!",
       items: [
-        { id: "right-life", label: "바른 생활", icon: "♥", tone: "blue", url: "https://example.com/integrated/right" },
-        { id: "wise-life", label: "슬기로운 생활", icon: "?", tone: "orange", url: "https://example.com/integrated/wise" },
-        { id: "fun-life", label: "즐거운 생활", icon: "♪", tone: "green", url: "https://example.com/integrated/fun" },
+        { id: "dinosaur", label: "공룡 관찰하기", icon: "🦖", tone: "orange", url: "https://cm5thzfsg8-lgtm.github.io/dinosour/" },
       ],
     },
   ],
