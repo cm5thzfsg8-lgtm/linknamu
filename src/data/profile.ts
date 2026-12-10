@@ -43,6 +43,7 @@ export const profile: Profile = {
       cheer: "소리 내어 또박또박 읽어 봐요!",
       items: [
         { id: "emotion-cards", label: "감정카드", icon: "😊", tone: "pink", url: "https://cm5thzfsg8-lgtm.github.io/mind/" },
+        { id: "emotion-drawing", label: "감정표정그리기", icon: "🎨", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/mindgame/" },
       ],
     },
     {
