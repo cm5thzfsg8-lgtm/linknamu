@@ -55,6 +55,7 @@ export const profile: Profile = {
       items: [
         { id: "plus-minus", label: "덧셈과 뺄셈", icon: "±", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/plusminus/" },
         { id: "number-tug", label: "숫자 줄다리기", icon: "🪢", tone: "orange", url: "https://cm5thzfsg8-lgtm.github.io/numbertug/" },
+        { id: "land-grid", label: "땅따먹기 격자", icon: "🚩", tone: "purple", url: "https://cm5thzfsg8-lgtm.github.io/landgrid/" },
       ],
     },
     {
