@@ -54,6 +54,7 @@ export const profile: Profile = {
       cheer: "천천히 생각하면 답이 보여요!",
       items: [
         { id: "plus-minus", label: "덧셈과 뺄셈", icon: "±", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/plusminus/" },
+        { id: "number-tug", label: "숫자 줄다리기", icon: "🪢", tone: "orange", url: "https://cm5thzfsg8-lgtm.github.io/numbertug/" },
       ],
     },
     {
