@@ -44,6 +44,7 @@ export const profile: Profile = {
       items: [
         { id: "emotion-cards", label: "감정카드", icon: "😊", tone: "pink", url: "https://cm5thzfsg8-lgtm.github.io/mind/" },
         { id: "emotion-drawing", label: "감정표정그리기", icon: "🎨", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/mindgame/" },
+        { id: "chosung", label: "초성 퀴즈", icon: "ㄱ", tone: "purple", url: "https://cm5thzfsg8-lgtm.github.io/chosung/" },
       ],
     },
     {
@@ -56,6 +57,7 @@ export const profile: Profile = {
         { id: "plus-minus", label: "덧셈과 뺄셈", icon: "±", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/plusminus/" },
         { id: "number-tug", label: "숫자 줄다리기", icon: "🪢", tone: "orange", url: "https://cm5thzfsg8-lgtm.github.io/numbertug/" },
         { id: "land-grid", label: "땅따먹기 격자", icon: "🚩", tone: "purple", url: "https://cm5thzfsg8-lgtm.github.io/landgrid/" },
+        { id: "treasure", label: "보물 지도 찾기", icon: "🗺️", tone: "green", url: "https://cm5thzfsg8-lgtm.github.io/treasure/" },
       ],
     },
     {
@@ -68,6 +70,8 @@ export const profile: Profile = {
         { id: "dinosaur", label: "공룡 관찰하기", icon: "🦖", tone: "orange", url: "https://cm5thzfsg8-lgtm.github.io/dinosour/" },
         { id: "body-talk", label: "몸으로 말해요", icon: "🙆", tone: "pink", url: "https://cm5thzfsg8-lgtm.github.io/bodytalk/" },
         { id: "winter-tug", label: "겨울 안전 줄다리기", icon: "⛄", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/wintertug/" },
+        { id: "piece-pic", label: "조각 그림 퀴즈", icon: "🧩", tone: "green", url: "https://cm5thzfsg8-lgtm.github.io/piecepic/" },
+        { id: "missing", label: "무엇이 없어졌을까?", icon: "🔍", tone: "purple", url: "https://cm5thzfsg8-lgtm.github.io/missing/" },
       ],
     },
   ],
