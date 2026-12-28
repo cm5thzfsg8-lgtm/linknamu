@@ -66,6 +66,8 @@ export const profile: Profile = {
       cheer: "주변을 잘 살펴보면 재미있는 게 가득해요!",
       items: [
         { id: "dinosaur", label: "공룡 관찰하기", icon: "🦖", tone: "orange", url: "https://cm5thzfsg8-lgtm.github.io/dinosour/" },
+        { id: "body-talk", label: "몸으로 말해요", icon: "🙆", tone: "pink", url: "https://cm5thzfsg8-lgtm.github.io/bodytalk/" },
+        { id: "winter-tug", label: "겨울 안전 줄다리기", icon: "⛄", tone: "blue", url: "https://cm5thzfsg8-lgtm.github.io/wintertug/" },
       ],
     },
   ],
